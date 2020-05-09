@@ -8,7 +8,8 @@
 ### 專案參與條件與權利：
 - 需為 SHELTER ZONE 之成員
 
-- 需加入 SHELTER ZONE Github Organization (不會使用者，可向伺服器內部 @Coder 或 頻道詢問)
+- 需加入 `SHELTER ZONE Github Organization (SZ.Org)` (不會使用Github，可向伺服器內部 @Coder 或 頻道詢問)
+> 欲加入 SZ.Org 需先註冊 Github，並給予 @Proladon 你的 Github ID 或是 Email，隨後會寄出邀請函，請至信箱查收
 
 - 自由參加，無強制規定
 
