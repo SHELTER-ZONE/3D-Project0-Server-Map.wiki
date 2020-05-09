@@ -8,7 +8,7 @@
 ### 專案參與條件與權利：
 - 需為 SHELTER ZONE 之成員
 
-- 需加入 SHELTER ZONE Github Organization (不會使用者，可像伺服器內部 @Coder 或 頻道詢問)
+- 需加入 SHELTER ZONE Github Organization (不會使用者，可向伺服器內部 @Coder 或 頻道詢問)
 
 - 自由參加，無強制規定
 
