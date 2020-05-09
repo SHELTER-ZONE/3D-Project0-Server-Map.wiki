@@ -22,3 +22,6 @@
 很抱歉，目前還沒打算開放外部人士參與，如想參與專案只能先加入 SHELTER ZONE 。
 
 目前也尚未有與外部人士對應策略，如非伺服器內成員，可能會造成溝通混亂等情況，請見諒。
+
+### 注意事項
+請隨時關注：[專案 Road Map](https://github.com/SHELTER-ZONE/3D-Project0-Server-Map/projects/1) 與 伺服器內部公告
